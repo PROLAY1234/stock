@@ -1,0 +1,11 @@
+ID,Item Name,Category,Quantity,Unit Price,Last Updated,Min Stock Level,Supplier
+1,Wireless Mouse,pp,50,29.99,2026-04-29,20,Office World Ltd.
+2,USB-C Hub,Electronics,30,45.50,2026-04-30,15,TechSupply Co.
+3,Office Chair,Furniture,12,199.00,2026-04-30,5,Office World Ltd.
+4,Notebook A4,Stationery,200,3.99,2026-04-30,50,PaperPro Supplies
+5,Standing Desk,Furniture,8,349.00,2026-04-30,10,Office World Ltd.
+6,HDMI Cable 2m,Electronics,75,12.99,2026-04-30,25,TechSupply Co.
+7,Ballpoint Pens (Box),Stationery,150,8.50,2026-04-30,40,PaperPro Supplies
+8,Laptop Stand,Electronics,40,35.00,2026-04-30,10,TechSupply Co.
+9,Whiteboard Markers,Stationery,100,6.25,2026-04-30,30,PaperPro Supplies
+10,Filing Cabinet,Furniture,5,120.00,2026-04-30,8,Office World Ltd.
